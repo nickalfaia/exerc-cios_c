@@ -1,1 +1,1 @@
-# exerc-cios_c
+# exercicios_c
